@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>講演会アーカイブ｜船橋市整形外科医会</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<div class="topbar"><div class="wrap topbar-in">
+<span>船橋市医師会 ｜ 一般社団法人</span>
+<span><a href="https://www.funa-med.com/" target="_blank" rel="noopener">船橋市医師会トップへ</a></span>
+</div></div>
+<header class="hero">
+  <img class="hero-img" src="assets/hero.jpg" alt="">
+  <div class="wrap hero-in">
+    <p class="hero-en">Funabashi Orthopaedic Association</p>
+    <h1 class="hero-title">船橋市整形外科医会</h1>
+  </div>
+</header>
+<nav class="gnav"><div class="wrap gnav-in">
+<a href="index.html">トップ</a><a href="archive.html">講演会アーカイブ</a><a href="index.html#about">本会について</a><a href="index.html#contact">お問い合わせ</a>
+</div></nav>
+<main class="wrap">
+<h2 style="font-size:28px">講演会アーカイブ</h2>
+<div class="tabs" role="tablist">
+  <button role="tab" id="tab-b-l" aria-selected="true" onclick="showTab('lectures')">過去の講演会</button>
+  <button role="tab" id="tab-b-n" aria-selected="false" onclick="showTab('news')">過去のお知らせ</button>
+</div>
+
+<div id="panel-lectures">
+  <div class="filters">
+    <label>年度
+      <select id="fy" onchange="filterList()">
+        <option value="">すべて</option>
+        <option value="2026">2026年度（令和8年度）</option>
+      </select></label>
+    <label class="search">キーワード<input type="search" id="kw" placeholder="演題・講師名・所属など" oninput="filterList()"></label>
+    <span id="count"></span>
+  </div>
+  <div id="archive-root">
+  <p class="year-head" data-fy="2026">2026年度（令和8年度）</p>
+    <ul class="list"><li class="arch-item" data-fy="2026" data-search="人工膝関節置換術の長期成績と課題 高橋 健 サンプル医科大学 整形外科 准教授 船橋市医師会館 3階 講堂">
+      <span class="d">2026年11月19日（木） 19:00〜20:30</span>
+      <span>        <span class="t">人工膝関節置換術の長期成績と課題</span><br>
+        <span class="s">講師：サンプル医科大学 整形外科 准教授 高橋 健 先生</span><br>
+      <span class="s">会場：船橋市医師会館 3階 講堂</span></span>
+      </li></ul>
+    <ul class="list"><li class="arch-item" data-fy="2026" data-search="手外科診療 up to date 伊藤 誠 サンプル手外科クリニック 院長 船橋市医師会館 3階 講堂">
+      <span class="d">2026年9月17日（木） 19:00〜20:30</span>
+      <span>        <span class="t">手外科診療 Up to date</span><br>
+        <span class="s">講師：サンプル手外科クリニック 院長 伊藤 誠 先生</span><br>
+      <span class="s">会場：船橋市医師会館 3階 講堂</span></span>
+      </li></ul>
+    <ul class="list"><li class="arch-item" data-fy="2026" data-search="腰部脊柱管狭窄症の薬物療法と手術適応 渡辺 修 サンプル総合病院 脊椎センター 部長 船橋市医師会館 3階 講堂">
+      <span class="d">2026年6月18日（木） 19:00〜20:30</span>
+      <span>        <span class="t">腰部脊柱管狭窄症の薬物療法と手術適応</span><br>
+        <span class="s">講師：サンプル総合病院 脊椎センター 部長 渡辺 修 先生</span><br>
+      <span class="s">会場：船橋市医師会館 3階 講堂</span></span>
+      </li></ul>
+  </div>
+</div>
+
+<div id="panel-news" hidden>
+  <ul class="list news">
+    <li><time>2026年12月1日</time>
+      <p class="ntitle"><span class="tag">重要</span>第118回 学術講演会のご案内を掲載しました</p>
+      <p>令和9年1月21日（木）開催の学術講演会の案内を掲載しました。会員の先生方のご参加をお待ちしております。</p></li>
+    <li><time>2026年11月25日</time>
+      <p class="ntitle">年末年始の医師会事務局休業について</p>
+      <p>12月29日（火）〜1月3日（日）は事務局を休業いたします。</p></li>
+    <li><time>2026年10月1日</time>
+      <p class="ntitle">会員名簿の更新についてのお願い</p>
+      <p>所属・連絡先に変更のある先生は事務局までご連絡ください。</p></li>
+    <li><time>2026年9月1日</time>
+      <p class="ntitle">第116回 学術講演会のご案内</p>
+      <p>9月17日（木）に学術講演会を開催いたします。</p></li>
+    <li><time>2026年7月10日</time>
+      <p class="ntitle">夏季休業のお知らせ</p>
+      <p>8月13日〜16日は事務局を休業いたします。</p></li>
+  </ul>
+</div>
+<script>
+function showTab(name){
+  document.getElementById('panel-lectures').hidden = name!=='lectures';
+  document.getElementById('panel-news').hidden = name!=='news';
+  document.getElementById('tab-b-l').setAttribute('aria-selected', name==='lectures');
+  document.getElementById('tab-b-n').setAttribute('aria-selected', name==='news');
+}
+function filterList(){
+  var fy=document.getElementById('fy').value, kw=document.getElementById('kw').value.trim().toLowerCase(), n=0;
+  document.querySelectorAll('.arch-item').forEach(function(el){
+    var ok=(!fy||el.dataset.fy===fy)&&(!kw||el.dataset.search.indexOf(kw)>=0);
+    el.parentElement.style.display=ok?'':'none'; if(ok)n++;
+  });
+  document.querySelectorAll('.year-head').forEach(function(h){
+    var any=false; document.querySelectorAll('.arch-item[data-fy="'+h.dataset.fy+'"]').forEach(function(el){ if(el.parentElement.style.display!=='none') any=true; });
+    h.style.display=any?'':'none';
+  });
+  document.getElementById('count').textContent=n+' 件';
+}
+filterList();
+if(location.hash==='#news') showTab('news');
+</script>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p class="footer-name">船橋市整形外科医会</p>
+<p>お問い合わせ：船橋市医師会事務局　TEL 047-424-4771</p>
+<p class="footer-nav"><a href="index.html">トップ</a>｜<a href="archive.html">講演会アーカイブ</a>｜<a href="index.html#about">本会について</a>｜<a href="https://www.funa-med.com/" target="_blank" rel="noopener">船橋市医師会</a></p>
+</div></footer>
+</body></html>
