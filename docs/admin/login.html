@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta name="robots" content="noindex"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>管理者ログイン｜船橋市整形外科医会</title><link rel="stylesheet" href="admin.css"></head><body>
+<div class="login-box"><h1>管理者ログイン</h1>
+<form method="post">
+<input type="hidden" name="csrf" value="">
+<label for="u">ID</label><input type="text" id="u" name="username" required autocomplete="username">
+<label for="p">パスワード</label><input type="password" id="p" name="password" required autocomplete="current-password">
+<p style="margin-top:22px"><button class="btn" type="submit" style="width:100%">ログイン</button></p>
+</form>
+<p class="note">初期ID：admin ／ 初期パスワード：funabashi2027<br>初回ログイン後は「ログイン設定」から必ずパスワードを変更してください。</p>
+<p class="note"><a href="../index.html">← 公開ページへ戻る</a></p>
+</div><script>
+// 確認用プレビュー：保存・削除などは行わない
+document.addEventListener('submit', function (e) {
+  e.preventDefault();
+  if (e.target.querySelector('input[name="password"]') && !e.target.querySelector('input[name="new"]')) { location.href = 'index.html'; return; }
+  alert('これは確認用のプレビューです。保存・削除はされません。\n実際の操作は医師会サーバー上の管理画面で行います。');
+}, true);
+</script>
+</body></html>
