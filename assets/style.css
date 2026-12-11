@@ -13,6 +13,8 @@ h3{font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
 .next{border:1px solid var(--line);border-top:4px solid var(--deep);padding:28px 32px;background:#fdfefe}
 .next-date{font-size:34px;font-weight:700;color:var(--deep);margin:0;line-height:1.4}.next-date small{font-size:16px;color:var(--muted)}
 .next-no{color:var(--deep);font-weight:700;margin:0}
+.next-pdf-image{margin:16px 0 6px}.next-pdf-image img{width:300px;max-width:100%;height:auto;display:block;border:1px solid var(--line)}
+.next-pdf-caption{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
 .talk{border-top:1px dashed var(--line);padding:16px 0 4px}.talk:first-of-type{border-top:none}
 .talk-title{font-size:22px;margin:4px 0 10px;line-height:1.5}.talk-label{font-size:12px;letter-spacing:.15em;color:var(--deep);font-weight:700;margin:0}
 dl.info{display:grid;grid-template-columns:4em 1fr;gap:6px 14px;margin:0 0 8px} dl.info dt{font-weight:700;color:var(--deep);font-size:14px} dl.info dd{margin:0}

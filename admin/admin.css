@@ -1,0 +1,14 @@
+body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;color:#2b3533;background:#f4f7f6;font-size:17px;line-height:1.7}
+.a-wrap{max-width:900px;margin:0 auto;padding:0 20px} main.a-wrap{padding-top:24px;padding-bottom:48px}
+.a-head{background:#1d4f47;color:#fff;padding:12px 0}.a-head-in{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-weight:700}.a-head a{color:#fff;margin-left:14px;font-size:14.5px}
+h1{font-size:24px;color:#1d4f47} h2{font-size:20px;color:#1d4f47;border-bottom:2px solid #1d4f47;padding-bottom:6px}
+table{width:100%;border-collapse:collapse;background:#fff} th,td{border:1px solid #d9e2de;padding:10px;text-align:left;vertical-align:top} th{background:#e8f2ef}
+label{display:block;font-weight:700;margin:16px 0 4px} input[type=text],input[type=date],input[type=time],input[type=password],textarea,select{width:100%;font:inherit;padding:9px 12px;border:1px solid #aebfb9;border-radius:4px;background:#fff}
+textarea{min-height:90px}.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.btn{display:inline-block;background:#1d4f47;color:#fff;border:0;padding:11px 28px;border-radius:4px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.btn-sub{background:#fff;color:#1d4f47;border:2px solid #1d4f47}.btn-danger{background:#b03a2e}
+.card{background:#fff;border:1px solid #d9e2de;padding:20px 24px;margin-bottom:20px}
+.msg{background:#e8f2ef;border:1px solid #1d4f47;padding:10px 16px;margin-bottom:16px}.err{background:#fdeeee;border:1px solid #b03a2e;padding:10px 16px;margin-bottom:16px;color:#b03a2e}
+.note{font-size:14px;color:#68736f}.warn{background:#fff3cd;border:1px solid #d9a400;padding:10px 16px;margin-bottom:16px}
+.login-box{max-width:420px;margin:60px auto;background:#fff;border:1px solid #d9e2de;padding:28px}
+fieldset{border:1px solid #d9e2de;margin:18px 0;padding:6px 18px 18px} legend{font-weight:700;color:#1d4f47;padding:0 8px}

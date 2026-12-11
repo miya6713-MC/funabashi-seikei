@@ -1,0 +1,5 @@
+# 登録データ・ログイン情報を外部から直接読めないようにする。
+Require all denied
+<IfModule mod_access_compat.c>
+  Deny from all
+</IfModule>

@@ -1,0 +1,11 @@
+# 案内PDFとプレビュー画像は公開ページから表示する。
+# スクリプト類だけ閲覧・実行を禁止する。
+# 注意: php_admin_flag は .htaccess では使えず、書くとこのフォルダ全体が
+# 500エラーになってPDF・画像まで表示できなくなるため使わない。
+<FilesMatch "\.(php|phtml|phar|cgi|pl)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.(pdf|jpg|jpeg|png|gif)$">
+  Require all granted
+</FilesMatch>
+Options -ExecCGI
